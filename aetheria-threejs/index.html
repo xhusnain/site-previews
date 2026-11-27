@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AETHERIA — Endless Planetary &amp; Cosmic Tour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CnaEpF5j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-bPASqjoA.css">
+  </head>
+  <body>
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- Entry Experience Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+      <div class="intro-card">
+        <div class="intro-eyebrow">ENDLESS 8-STAGE PLANETARY &amp; COSMIC ODYSSEY</div>
+        <h1 class="intro-title">AETHERIA</h1>
+        <p class="intro-subtitle">
+          Continuously scroll to fly across 4 procedural worlds, moons, asteroid canyons, a Dyson stargate, and a black hole singularity — with live music &amp; zoom controls.
+        </p>
+        <button id="enter-btn" class="enter-btn">
+          <span class="pulse-dot"></span>
+          Launch Planetary Tour
+        </button>
+        <div class="intro-hints">
+          <span>Scroll Continuously</span>
+          <span>•</span>
+          <span>Zoom In / Out ([ / ])</span>
+          <span>•</span>
+          <span>Drag to Orbit</span>
+          <span>•</span>
+          <span>Click Planets &amp; Crystals</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Minimalist Glassmorphic HUD -->
+    <div id="hud" class="hud hidden">
+      <header class="hud-top">
+        <div class="brand">
+          <div class="brand-orb"></div>
+          <div>
+            <div class="brand-name">AETHERIA</div>
+            <div class="brand-meta" id="track-meta">NEBULA DRIFT · 92 BPM</div>
+          </div>
+        </div>
+
+        <div class="chapter-pill" id="chapter-pill">
+          <span class="chapter-idx" id="chapter-idx">01</span>
+          <span class="chapter-divider">/</span>
+          <span class="chapter-name" id="chapter-name">AETHERIA CORE</span>
+          <span class="chapter-sub" id="chapter-sub">Harmonic Sanctuary · 6 Crystals</span>
+        </div>
+
+        <div class="top-actions">
+          <div class="eq-bars" id="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button id="toggle-music-btn" class="icon-pill" title="Play / Pause Music (M)">
+            <span id="music-icon">❚❚</span>
+            <span id="music-label">Playing</span>
+          </button>
+          <button id="toggle-journey-btn" class="icon-pill" title="Auto-Pilot Continuous Tour (A)">
+            <span>➤</span>
+            <span>Auto-Tour</span>
+          </button>
+          <button id="toggle-orbit-btn" class="icon-pill active" title="Camera Sway (O)">
+            <span>◎</span>
+            <span>Sway</span>
+          </button>
+          <button id="hide-hud-btn" class="icon-pill" title="Hide UI (H)">
+            <span>◈</span>
+            <span>Zen</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Right-Side 8-Stage Planetary Timeline -->
+      <aside class="chapter-rail" aria-label="Planetary Tour Chapters">
+        <div class="rail-track">
+          <div class="rail-fill" id="rail-fill"></div>
+        </div>
+        <button class="rail-node active" data-chapter="0" title="01 Aetheria Core">
+          <span class="rail-label">01 Core</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="1" title="02 Solara Prime">
+          <span class="rail-label">02 Solara</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="2" title="03 Cryo-IX">
+          <span class="rail-label">03 Cryo-IX</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="3" title="04 Verdantia">
+          <span class="rail-label">04 Verdantia</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="4" title="05 Chronos Saturnus">
+          <span class="rail-label">05 Chronos</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="5" title="06 Helix Canyon">
+          <span class="rail-label">06 Helix</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="6" title="07 Hyper-Stargate">
+          <span class="rail-label">07 Stargate</span>
+          <span class="rail-dot"></span>
+        </button>
+        <button class="rail-node" data-chapter="7" title="08 Gargantua">
+          <span class="rail-label">08 Gargantua</span>
+          <span class="rail-dot"></span>
+        </button>
+      </aside>
+
+      <div class="scroll-cue" id="scroll-cue">
+        <span class="scroll-mouse"><span></span></span>
+        <span>Keep scrolling to tour every planet &amp; loop infinitely (or press A for Auto-Tour)</span>
+      </div>
+
+      <footer class="hud-bottom">
+        <div class="mood-selector" id="mood-selector">
+          <button class="mood-btn active" data-mood="nebula">Nebula Drift</button>
+          <button class="mood-btn" data-mood="solar">Solar Flare</button>
+          <button class="mood-btn" data-mood="emerald">Emerald Abyss</button>
+          <button class="mood-btn" data-mood="hypernova">Hypernova</button>
+        </div>
+
+        <div class="audio-controls">
+          <div class="zoom-group" title="Zoom Out / In ([ / ] or Ctrl+Scroll)">
+            <button id="zoom-out-btn" class="mini-btn" title="Zoom Out Wide ([)">−</button>
+            <input id="zoom-slider" type="range" min="0.45" max="2.4" step="0.05" value="1.0" />
+            <button id="zoom-in-btn" class="mini-btn" title="Zoom In Close (])">+</button>
+            <span class="zoom-readout" id="zoom-readout">1.0x</span>
+          </div>
+
+          <label class="control-slider">
+            <span>Energy</span>
+            <input id="energy-slider" type="range" min="0.2" max="1.6" step="0.05" value="1.0" />
+          </label>
+          <label class="control-slider">
+            <span>Vol</span>
+            <input id="volume-slider" type="range" min="0" max="1" step="0.02" value="0.72" />
+          </label>
+          <button id="pulse-btn" class="pulse-action-btn" title="Emit Harmonic Shockwave (Space)">
+            Pulse
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <button id="restore-hud-btn" class="restore-hud-btn hidden" title="Show UI (H)">
+      Show Controls (H)
+    </button>
+
+  </body>
+</html>
