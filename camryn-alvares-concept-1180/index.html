@@ -44,21 +44,21 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,9.5vw,118px);li
 h1 em{color:var(--amber);font-style:italic}
 .lede{max-width:560px;color:var(--mute);font-size:clamp(16px,2vw,19px);position:relative;z-index:1}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;position:relative;z-index:1}
-.reel{position:relative;margin-top:48px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000;width:100%;display:block;box-shadow:0 40px 90px -30px rgba(139,92,246,.35)}
+.reel{position:relative;margin-top:48px;margin-bottom:0;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000;width:100%;display:block;box-shadow:0 40px 90px -30px rgba(139,92,246,.35)}
 .reel .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.4s var(--ease)}
 .reel .slide.on{opacity:1;animation:kb 9s linear forwards}
 @keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
 .reel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,rgba(0,0,0,.65));pointer-events:none}
-.reel .lt,.reel .play,.reel .cap{position:absolute;z-index:2}
+.reel .lt,.reel .play{position:absolute;z-index:2}
 .reel .lt{top:16px;left:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;display:flex;align-items:center;gap:8px}
 .reel .lt:before{content:"";width:7px;height:7px;border-radius:50%;background:#ef4444;animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.2}}
 .reel .play{inset:0;margin:auto;width:78px;height:78px;border-radius:50%;background:rgba(245,184,46,.95);display:grid;place-items:center;transition:transform .35s var(--ease)}
 .reel:hover .play{transform:scale(1.1)}
 .reel .play svg{width:26px;margin-left:4px;fill:#1a1203}
-.reel .cap{text-align:left;left:20px;bottom:16px;right:20px;font-size:13px;color:#e8e3da;display:flex;justify-content:space-between;gap:12px}
-.reel .cap b{font-family:var(--serif);font-weight:400;font-size:clamp(18px,3vw,26px)}
-@media(max-width:640px){.reel .cap span{display:none}.reel .play{width:56px;height:56px}.reel .play svg{width:20px}.reel .cap b{font-size:16px}.reel .lt{top:10px;left:12px}}
+.rcap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:13px;color:var(--mute)}
+.rcap b{font-family:var(--serif);font-weight:400;font-size:clamp(18px,2.6vw,24px);color:var(--text)}
+@media(max-width:640px){.rcap span{display:none}.reel .play{width:56px;height:56px}.reel .play svg{width:20px}.reel .lt{top:10px;left:12px}}
 /* sections */
 section{padding:84px 0}
 .sh{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
@@ -84,8 +84,8 @@ h2 em{color:var(--amber)}
 .tile .cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
 .tile h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.15;margin-top:6px}
 .tile.hide{display:none}
-.tile.game .th{background:linear-gradient(135deg,#1b1330,#2a1a52 55%,#3a2410);display:grid;place-items:center}
-.tile.game .th span{font-family:var(--serif);font-size:30px;color:var(--amber)}
+.tile.game .th{position:relative}
+.tile.game .th.g1{background:linear-gradient(135deg,#0a1a3a,#1d3d8f)}.tile.game .th.g2{background:linear-gradient(135deg,#3a1208,#c2410c)}.tile.game .th.g3{background:linear-gradient(135deg,#032a3a,#0e7490)}.tile.game .th.g4{background:linear-gradient(135deg,#1a2a10,#4d2a5e)}.tile.game .th .gn{position:absolute;left:14px;bottom:12px;font-family:var(--serif);font-size:24px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.7)}.tile.game .th:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.6));pointer-events:none}
 .note{font-size:13px;color:var(--mute);margin-top:22px}
 .note a{color:var(--text);border-bottom:1px solid var(--line)}
 /* about */
@@ -152,8 +152,8 @@ html{scroll-behavior:auto}
     <div class="slide" data-id="xM60g1Ua5ss" data-t="The Secret Friend" style="background-image:url(https://i.ytimg.com/vi/xM60g1Ua5ss/maxresdefault.jpg)"></div>
     <span class="lt">Showreel</span>
     <span class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span>
-    <span class="cap"><b id="rcap">Last Orders &middot; An AI short film</b><span>Press play</span></span>
-  </button>
+    </button>
+  <div class="rcap"><b id="rcap">Last Orders &middot; An AI short film</b><span>Press the frame to play</span></div>
 </div></div>
 
 <section id="work"><div class="wrap">
@@ -215,13 +215,13 @@ const W=[
 {t:"Nua UGC ad",c:"UGC ad",f:"ads",id:"M4IhhrMhBt8",v:1},
 {t:"Nua UGC ad, take two",c:"UGC ad",f:"ads",id:"XFA44c4pAwg",v:1}
 ];
-const G=[["Cam Invaders","Pilot the ship. Blast the swarm.","https://cam-invaders.lovable.app/"],["Super Cam","Retro platforming, max chaos.","https://super-cam.lovable.app/"],["Deep Sea Duel","Ride the shrimp. Battle the deep.","https://deepseaduel.life/"],["Totally Normal Valley","Where nothing scary ever happens.","https://totallynormalvalley.lovable.app/"]];
+const G=[["Cam Invaders","Pilot the ship. Blast the swarm.","https://cam-invaders.lovable.app/","https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/af421267-22de-41d9-b4fc-477992083bed/id-preview-a830082c--9c75c7a9-33da-42ad-b922-38c1e33f5bc7.lovable.app-1776625076652.png","g1"],["Super Cam","Retro platforming, max chaos.","https://super-cam.lovable.app/","https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c07eeca8-8031-4b47-8f34-5bc45f2f5d8b/id-preview-af8c5186--a8029740-81ec-492e-bb55-c0348a4fc30f.lovable.app-1776621267996.png","g2"],["Deep Sea Duel","Ride the shrimp. Battle the deep.","https://deepseaduel.life/","https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777277641735-Deep_Sea_Duel_cover_art.webp","g3"],["Totally Normal Valley","Where nothing scary ever happens.","https://totallynormalvalley.lovable.app/","https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777030905536-cover_image.webp","g4"]];
 const grid=document.getElementById('grid');
 const PL='<svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg>';
 W.forEach(w=>{const b=document.createElement('button');b.className='tile';b.dataset.f=w.f;b.dataset.id=w.id;if(w.v)b.dataset.v=1;
 b.innerHTML=`<div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${w.id}/hqdefault.jpg" alt=""><span class="pl">${PL}</span></div><div class="meta"><div class="cat">${w.c}</div><h3>${w.t}</h3></div>`;grid.appendChild(b)});
 G.forEach(g=>{const a=document.createElement('a');a.className='tile game';a.dataset.f='game';a.href=g[2];a.target='_blank';a.rel='noopener';
-a.innerHTML=`<div class="th"><span>${g[0]}</span></div><div class="meta"><div class="cat">Playable game</div><h3>${g[1]}</h3></div>`;grid.appendChild(a)});
+a.innerHTML=`<div class="th ${g[4]}"><img loading="lazy" src="${g[3]}" alt="${g[0]} cover" onerror="this.remove()"><span class="gn">${g[0]}</span></div><div class="meta"><div class="cat">Playable game</div><h3>${g[1]}</h3></div>`;grid.appendChild(a)});
 /* filter */
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
 document.querySelectorAll('.tile').forEach(t=>t.classList.toggle('hide',c.dataset.f!=='all'&&t.dataset.f!==c.dataset.f))});
