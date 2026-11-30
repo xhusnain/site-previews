@@ -4,238 +4,193 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Camryn Alvares | GenAI Video, Short Films, Games</title>
+<title>Camryn Alvares | AI film, ads and games</title>
 <meta name="description" content="Homepage concept for Camryn Alvares, GenAI video, short films, social and games.">
-<meta name="theme-color" content="#0b0a0d">
+<meta name="theme-color" content="#0d0c0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0a0d;--bg2:#121016;--card:#16131b;--line:rgba(255,255,255,.09);--text:#f2eee6;--mute:#a59fae;--amber:#f5b82e;--violet:#8b5cf6;--ease:cubic-bezier(.22,.61,.36,1);
---serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--bg:#0d0c0b;--ink:#ece6da;--mute:#8d867a;--line:rgba(236,230,218,.16);--red:#d4361f;
+--disp:"Archivo",Impact,sans-serif;--sans:"Hanken Grotesk",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--pad:clamp(18px,3.4vw,48px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
-.grain{position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-.bar{background:#050407;color:var(--mute);font-size:12.5px;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line);position:relative;z-index:60}
-/* nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(11,10,13,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .in{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:var(--serif);font-size:24px;letter-spacing:-.01em}
-.logo i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-right:10px;box-shadow:0 0 14px var(--amber)}
-.links{display:none;gap:30px;font-size:14px;color:var(--mute)}
-.links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font-weight:500;font-size:14.5px;border:1px solid var(--line);transition:transform .3s var(--ease),background .3s,border-color .3s}
-.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
-.btn.pri{background:var(--amber);color:#1a1203;border-color:var(--amber)}
-.btn.pri:hover{background:#ffc94d}
-@media(min-width:820px){.links{display:flex}}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.d{font-family:var(--disp);font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:.86;letter-spacing:-.005em}
+/* top note */
+.note{font-family:var(--mono);font-size:11px;color:var(--mute);padding:9px var(--pad);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+/* header */
+.hd{position:absolute;top:34px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad)}
+.hd nav{display:flex;gap:clamp(14px,3vw,34px)}
+.hd a:hover{color:var(--red)}
 /* hero */
-.hero{position:relative;padding:56px 0 40px;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(139,92,246,.28),transparent);pointer-events:none}
-.hero:after{content:"";position:absolute;left:-15%;top:30%;width:50vw;height:50vw;max-width:700px;max-height:700px;background:radial-gradient(closest-side,rgba(245,184,46,.13),transparent);pointer-events:none}
-.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:28px;height:1px;background:var(--amber)}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,9.5vw,118px);line-height:.98;letter-spacing:-.025em;margin:22px 0 24px;position:relative;z-index:1}
-h1 em{color:var(--amber);font-style:italic}
-.lede{max-width:560px;color:var(--mute);font-size:clamp(16px,2vw,19px);position:relative;z-index:1}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;position:relative;z-index:1}
-.reel{position:relative;margin-top:48px;margin-bottom:0;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000;width:100%;display:block;box-shadow:0 40px 90px -30px rgba(139,92,246,.35)}
-.reel .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.4s var(--ease)}
-.reel .slide.on{opacity:1;animation:kb 9s linear forwards}
-@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
-.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,rgba(0,0,0,.65));pointer-events:none}
-.reel .lt,.reel .play{position:absolute;z-index:2}
-.reel .lt{top:16px;left:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;display:flex;align-items:center;gap:8px}
-.reel .lt:before{content:"";width:7px;height:7px;border-radius:50%;background:#ef4444;animation:blink 1.6s infinite}
-@keyframes blink{50%{opacity:.2}}
-.reel .play{inset:0;margin:auto;width:78px;height:78px;border-radius:50%;background:rgba(245,184,46,.95);display:grid;place-items:center;transition:transform .35s var(--ease)}
-.reel:hover .play{transform:scale(1.1)}
-.reel .play svg{width:26px;margin-left:4px;fill:#1a1203}
-.rcap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:13px;color:var(--mute)}
-.rcap b{font-family:var(--serif);font-weight:400;font-size:clamp(18px,2.6vw,24px);color:var(--text)}
-@media(max-width:640px){.rcap span{display:none}.reel .play{width:56px;height:56px}.reel .play svg{width:20px}.reel .lt{top:10px;left:12px}}
+.hero{position:relative;height:calc(100svh - 34px);min-height:560px;overflow:hidden;background:#000;display:block;width:100%;cursor:pointer}
+.hero .bg{position:absolute;inset:0;background:url(https://i.ytimg.com/vi/Un3EGxl6M-M/maxresdefault.jpg) center/cover;animation:zoom 22s ease-out forwards;transform-origin:100% 36%}
+@keyframes zoom{from{transform:scale(1.6)}to{transform:scale(1.7)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.55),rgba(13,12,11,0) 22%,rgba(13,12,11,0) 40%,rgba(13,12,11,.96))}
+.hero .ft{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(20px,3.5vw,44px);z-index:5}
+.hero h1{font-size:clamp(46px,10.6vw,200px);margin-left:-.03em;color:var(--ink);white-space:nowrap}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:clamp(14px,2vw,26px);padding-top:16px;border-top:1px solid var(--line)}
+.hero .row p{max-width:430px;font-size:clamp(15px,1.5vw,18px)}
+.hero .pl{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.hero .pl i{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.hero .pl svg{width:11px;fill:#fff;margin-left:2px}
+@media(max-width:700px){.hd nav a:not(:last-child){display:none}.hero .row{flex-direction:column;align-items:flex-start;gap:14px}.hero .row p{max-width:none}.note span{font-size:10.5px}.hero .bg{background-position:30% center}}
 /* sections */
-section{padding:84px 0}
-.sh{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.6vw,64px);line-height:1.02;letter-spacing:-.02em}
-h2 em{color:var(--amber)}
-.sub{color:var(--mute);max-width:560px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:26px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--mute);transition:.25s}
-.chip:hover{color:var(--text)}
-.chip.on{background:var(--text);color:#111;border-color:var(--text)}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
-@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.tile{position:relative;text-align:left;display:block;width:100%;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .45s var(--ease),border-color .3s}
-.tile:hover{transform:translateY(-5px);border-color:rgba(245,184,46,.45)}
-.tile .th{aspect-ratio:16/9;overflow:hidden;position:relative;background:#000}
-.tile .th img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-.tile:hover .th img{transform:scale(1.07)}
-.tile .pl{position:absolute;right:14px;bottom:14px;width:42px;height:42px;border-radius:50%;background:rgba(11,10,13,.7);backdrop-filter:blur(6px);display:grid;place-items:center;border:1px solid rgba(255,255,255,.2)}
-.tile .pl svg{width:14px;fill:#fff;margin-left:2px}
-.tile .meta{padding:16px 18px 18px}
-.tile .cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-.tile h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.15;margin-top:6px}
-.tile.hide{display:none}
-.tile.game .th{position:relative}
-.tile.game .th.g1{background:linear-gradient(135deg,#0a1a3a,#1d3d8f)}.tile.game .th.g2{background:linear-gradient(135deg,#3a1208,#c2410c)}.tile.game .th.g3{background:linear-gradient(135deg,#032a3a,#0e7490)}.tile.game .th.g4{background:linear-gradient(135deg,#1a2a10,#4d2a5e)}.tile.game .th .gn{position:absolute;left:14px;bottom:12px;font-family:var(--serif);font-size:24px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.7)}.tile.game .th.g2 .gn,.tile.game .th.g3 .gn,.tile.game .th.g4 .gn{display:none}.tile.game .th.g1 img{object-fit:contain}.tile.game .th:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.6));pointer-events:none}
-.note{font-size:13px;color:var(--mute);margin-top:22px}
-.note a{color:var(--text);border-bottom:1px solid var(--line)}
+.sec{padding:clamp(70px,10vw,140px) var(--pad) 0}
+.lbl{display:flex;justify-content:space-between;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-bottom:clamp(20px,3vw,40px)}
+h2.d{font-size:clamp(48px,8vw,130px)}
+/* index */
+.idx{margin-top:clamp(24px,4vw,56px);border-top:1px solid var(--line)}
+.rowi{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:baseline;width:100%;padding:clamp(14px,1.8vw,24px) 0;border-bottom:1px solid var(--line);transition:color .25s,padding .35s cubic-bezier(.22,.61,.36,1)}
+.rowi .n{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.rowi .t{font-family:var(--disp);font-stretch:70%;font-weight:700;font-size:clamp(22px,3.6vw,50px);line-height:1;text-transform:uppercase;letter-spacing:-.005em}
+.rowi .k{font-family:var(--mono);font-size:12px;color:var(--mute);text-transform:uppercase;text-align:right}
+.rowi .th{display:none}
+@media(hover:hover){.rowi:hover{padding-left:14px;color:var(--red)}.rowi:hover .k{color:var(--ink)}}
+.rowi:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+@media(max-width:700px){.rowi{grid-template-columns:30px 1fr 64px;grid-template-areas:"n t th" "n k th";row-gap:4px}.rowi .n{grid-area:n}.rowi .t{grid-area:t}.rowi .k{grid-area:k;text-align:left}.rowi .th{display:block;grid-area:th;width:64px;height:64px;object-fit:cover;align-self:center}}
+.pv{position:fixed;left:0;top:0;width:min(340px,26vw);aspect-ratio:16/10;pointer-events:none;z-index:40;opacity:0;transition:opacity .2s;background:#000;overflow:hidden}
+.pv img{width:100%;height:100%;object-fit:cover}
+.pv.on{opacity:1}
+@media(hover:none){.pv{display:none}}
 /* about */
-.about{display:grid;gap:34px}
-@media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:70px;align-items:start}}
-.about p{color:var(--mute);margin-bottom:16px;font-size:17px}
-.about p b{color:var(--text);font-weight:500}
-.facts{display:grid;gap:0;border-top:1px solid var(--line)}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
-.facts span{color:var(--mute)}
-/* services */
-.svc{display:grid;gap:0;border-top:1px solid var(--line)}
-.svc .r{display:grid;gap:6px;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .35s var(--ease)}
-.svc .r:hover{padding-left:12px}
-.svc .n{font-size:12px;color:var(--amber);letter-spacing:.16em}
-.svc h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,40px);line-height:1.1}
-.svc p{color:var(--mute);max-width:620px}
-@media(min-width:860px){.svc .r{grid-template-columns:70px 1fr 1.2fr;align-items:baseline;gap:24px}}
+.about{display:grid;gap:clamp(24px,4vw,60px)}
+@media(min-width:900px){.about{grid-template-columns:5fr 7fr}}
+.about p.big{font-family:var(--sans);font-weight:500;font-size:clamp(24px,3.2vw,44px);line-height:1.18;letter-spacing:-.015em}
+.about p.big span{color:var(--mute)}
+.meta{margin-top:clamp(26px,4vw,50px);display:grid;grid-template-columns:repeat(2,1fr);gap:20px;border-top:1px solid var(--line);padding-top:16px;color:var(--mute)}
+.meta b{display:block;color:var(--ink);font-family:var(--sans);font-weight:500;text-transform:none;letter-spacing:0;font-size:16px;margin-top:4px}
+/* games: asymmetric */
+.games{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:clamp(24px,4vw,56px)}
+.g{position:relative;overflow:hidden;background:#1a1816;display:block}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,.61,.36,1),filter .4s;filter:saturate(.85)}
+.g:hover img{transform:scale(1.05);filter:none}
+.g .c{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;justify-content:space-between;gap:10px;align-items:flex-end}
+.g .c b{font-family:var(--disp);font-stretch:70%;font-weight:700;text-transform:uppercase;font-size:clamp(20px,2.4vw,32px);line-height:1}
+.g1{grid-column:span 4;aspect-ratio:16/9}.g2{grid-column:span 2;aspect-ratio:auto;min-height:100%}.g3{grid-column:span 3;aspect-ratio:16/9}.g4{grid-column:span 3;aspect-ratio:16/9}
+.g2 img{object-fit:contain;background:#05060f}
+@media(max-width:700px){.games{grid-template-columns:1fr}.g1,.g2,.g3,.g4{grid-column:auto;aspect-ratio:16/10;min-height:0}}
+/* what */
+.what{display:grid;gap:0;border-top:1px solid var(--line);margin-top:clamp(24px,4vw,56px)}
+.what div{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.what b{font-weight:500;font-size:20px}.what span{color:var(--mute)}
+@media(min-width:800px){.what div{grid-template-columns:5fr 7fr;gap:30px}}
 /* contact */
-.contact{text-align:center;position:relative;overflow:hidden;border-top:1px solid var(--line);background:radial-gradient(70% 90% at 50% 120%,rgba(139,92,246,.3),transparent)}
-.contact h2{font-size:clamp(40px,8vw,96px)}
-.contact .cta{justify-content:center}
-.mini{margin-top:24px;color:var(--mute);font-size:14px}
-footer{padding:26px 0 40px;text-align:center;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.ct{padding:clamp(80px,12vw,170px) var(--pad) 28px}
+.ct a.mail{display:block;font-family:var(--disp);font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:.9;font-size:clamp(40px,10.2vw,190px);word-break:break-word;transition:color .3s;margin:18px 0 28px;letter-spacing:-.01em}
+.ct a.mail:hover{color:var(--red)}
+.ct .links{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:clamp(60px,9vw,120px)}
+.ct .links a{border-bottom:1px solid var(--line);padding-bottom:2px}.ct .links a:hover{color:var(--red);border-color:var(--red)}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
 /* lightbox */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(5,4,7,.92);display:none;place-items:center;padding:20px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,7,6,.94);display:none;place-items:center;padding:20px}
 .lb.on{display:grid}
-.lb .box{width:min(1000px,100%);aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;position:relative}
-.lb.vert .box{aspect-ratio:9/16;width:min(380px,100%,calc((100vh - 60px)*.5625))}
+.lb .box{width:min(1100px,100%);aspect-ratio:16/9;background:#000;position:relative}
+.lb.vert .box{aspect-ratio:9/16;width:min(380px,100%,calc((100vh - 70px)*.5625))}
 .lb iframe{width:100%;height:100%;border:0}
-.lb .x{position:absolute;top:14px;right:18px;font-size:30px;line-height:1;color:#fff}
-.lb .fallback{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:13px;color:var(--mute)}
-.lb .fallback a{color:var(--text);text-decoration:underline}
+.lb .x{position:absolute;top:14px;right:var(--pad);color:#fff}
+.lb .fb{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:var(--mute)}
+.lb .fb a{color:var(--ink);text-decoration:underline}
 /* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-.reel .slide.on{animation:none}.rv{opacity:1;transform:none;transition:none}.reel .lt:before{animation:none}
-.tile,.tile .th img,.btn,.svc .r{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .bg{animation:none}.rv{opacity:1;transform:none;transition:none}.rowi,.g img{transition:none}}
 </style>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="bar">Concept by Husnain Babar &mdash; a quick direction, not final.</div>
+<div class="note"><span>Concept by Husnain Babar &mdash; a quick direction, not final.</span></div>
 
-<header class="nav"><div class="wrap in">
-  <a class="logo" href="#top"><i></i>Camryn Alvares</a>
-  <nav class="links" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#games">Games</a></nav>
-  <a class="btn pri" href="#contact">Book a project</a>
-</div></header>
+<header class="hd mono"><a href="#top">Camryn Alvares</a><nav><a href="#work">Work</a><a href="#about">About</a><a href="#games">Games</a><a href="#contact">Contact</a></nav></header>
 
 <main id="top">
-<div class="hero"><div class="wrap">
-  <div class="eyebrow">GenAI video &middot; Short films &middot; Social &middot; Games</div>
-  <h1>Cinema, made with <em>AI</em>. Directed by a human.</h1>
-  <p class="lede">Camryn Alvares makes AI short films, ads, mascots, music videos and playable games. Wide range, one eye for story and finish.</p>
-  <div class="cta"><a class="btn pri" href="#work">Watch selected work</a><a class="btn" href="#contact">Start a project</a></div>
-
-  <button class="reel" id="reel" data-id="Un3EGxl6M-M" aria-label="Play: Last Orders, an AI short film">
-    <div class="slide on" data-id="Un3EGxl6M-M" data-t="Last Orders &middot; An AI short film" style="background-image:url(https://i.ytimg.com/vi/Un3EGxl6M-M/maxresdefault.jpg)"></div>
-    <div class="slide" data-id="uLPsNO7Tghs" data-t="Data Centers That House the Digital World" style="background-image:url(https://i.ytimg.com/vi/uLPsNO7Tghs/maxresdefault.jpg)"></div>
-    <div class="slide" data-id="LvZNVB7ZzBQ" data-t="Burn the Backroads &middot; Music video" style="background-image:url(https://i.ytimg.com/vi/LvZNVB7ZzBQ/maxresdefault.jpg)"></div>
-    <div class="slide" data-id="xM60g1Ua5ss" data-t="The Secret Friend" style="background-image:url(https://i.ytimg.com/vi/xM60g1Ua5ss/maxresdefault.jpg)"></div>
-    <span class="lt">Showreel</span>
-    <span class="play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span>
-    </button>
-  <div class="rcap"><b id="rcap">Last Orders &middot; An AI short film</b><span>Press the frame to play</span></div>
-</div></div>
-
-<section id="work"><div class="wrap">
-  <div class="sh rv"><div class="eyebrow">Selected work</div><h2>A wide body of <em>work</em></h2><p class="sub">Short films to spec ads, characters to music videos. Tap anything to watch.</p></div>
-  <div class="chips rv" role="tablist" aria-label="Filter work">
-    <button class="chip on" data-f="all">All</button><button class="chip" data-f="film">Short films</button><button class="chip" data-f="ads">Ads &amp; social</button><button class="chip" data-f="anim">Animation &amp; mascots</button><button class="chip" data-f="music">Music video</button><button class="chip" data-f="game">Games</button>
+<button class="hero" id="hero" data-id="Un3EGxl6M-M" aria-label="Play Last Orders, an AI short film">
+  <div class="bg"></div>
+  <div class="ft">
+    <h1 class="d">Camryn Alvares</h1>
+    <div class="row"><p>I make AI short films, ads, characters and small games. Based in Canada.</p>
+    <span class="pl mono"><i><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></i>Play: Last Orders, AI short film</span></div>
   </div>
-  <div class="grid" id="grid"></div>
-  <p class="note">All videos are public links from Camryn's own site and channels. More at <a href="https://camrynalvares.com" target="_blank" rel="noopener">camrynalvares.com</a>.</p>
-</div></section>
+</button>
 
-<section id="about" style="background:var(--bg2)"><div class="wrap about">
-  <div class="rv"><div class="eyebrow">About</div><h2 style="margin-top:12px">Taste, speed, and <em>shipping.</em></h2></div>
-  <div class="rv">
-    <p><b>Beyond prompts.</b> Camryn runs the whole pipeline: concept, script, generation, edit and final delivery, with a producer's habits behind the creative.</p>
-    <p>Background in video editing, colour grading, graphic design and social media. Today the work spans AI film, brand content and small playable games built for the browser.</p>
-    <div class="facts">
-      <div><span>Based in</span>Canada</div>
-      <div><span>Focus</span>GenAI video, short films, social</div>
-      <div><span>Also</span>Gen AI game maker</div>
+<section class="sec" id="work">
+  <div class="lbl mono"><span>Work</span><span>12 films</span></div>
+  <h2 class="d rv">Selected<br>work</h2>
+  <div class="idx" id="idx"></div>
+</section>
+
+<section class="sec" id="about">
+  <div class="lbl mono"><span>About</span><span>Canada</span></div>
+  <div class="about">
+    <h2 class="d rv">About</h2>
+    <div class="rv">
+      <p class="big">I take a film from idea to final cut: concept, script, generation, edit, delivery. <span>I came to AI from video editing, colour grading and graphic design, and I still build like an editor.</span></p>
+      <div class="meta mono"><div>Focus<b>GenAI video, short films, social</b></div><div>Also<b>Gen AI game maker</b></div></div>
     </div>
   </div>
-</div></section>
-
-<section id="services"><div class="wrap">
-  <div class="sh rv"><div class="eyebrow">Services</div><h2>What you can <em>hire</em></h2></div>
-  <div class="svc">
-    <div class="r rv"><span class="n">01</span><h3>AI short films</h3><p>Story-led films with cinematic pacing, from script to final cut.</p></div>
-    <div class="r rv"><span class="n">02</span><h3>Ads, UGC &amp; product films</h3><p>Hook-first social ads and product showcases made without a physical shoot.</p></div>
-    <div class="r rv"><span class="n">03</span><h3>Mascots &amp; animated stories</h3><p>Recurring characters and tiny worlds that stay on-model across episodes.</p></div>
-    <div class="r rv"><span class="n">04</span><h3>Music videos</h3><p>Art-directed visuals for artists, without the location scouts and crew calls.</p></div>
-    <div class="r rv"><span class="n">05</span><h3>Games &amp; browser tools</h3><p>Playable arcade games and small creative tools you can open in a browser.</p></div>
+  <div class="what rv">
+    <div><b>Short films</b><span>Story-led, with cinematic pacing.</span></div>
+    <div><b>Ads, UGC and product films</b><span>Hook-first social ads and showcases, no physical shoot.</span></div>
+    <div><b>Characters and animated stories</b><span>Mascots that stay on model across episodes.</span></div>
+    <div><b>Music videos</b><span>Art-directed visuals without location scouts or crew calls.</span></div>
   </div>
-</div></section>
+</section>
 
-<section id="contact" class="contact"><div class="wrap rv">
-  <div class="eyebrow" style="justify-content:center">Let's make something</div>
-  <h2 style="margin:16px 0 28px">Got a project? <em>Let's talk.</em></h2>
-  <div class="cta"><a class="btn pri" href="mailto:camryn.alvares@gmail.com?subject=Project%20enquiry">Email Camryn</a><a class="btn" href="https://www.linkedin.com/in/camryn-alvares-533911215/" target="_blank" rel="noopener">LinkedIn</a></div>
-  <p class="mini">camryn.alvares@gmail.com</p>
-</div></section>
+<section class="sec" id="games">
+  <div class="lbl mono"><span>Games</span><span>Play in browser</span></div>
+  <h2 class="d rv">Games</h2>
+  <div class="games rv">
+    <a class="g g1" href="https://super-cam.lovable.app/" target="_blank" rel="noopener"><img loading="lazy" alt="Super Cam" src="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c07eeca8-8031-4b47-8f34-5bc45f2f5d8b/id-preview-af8c5186--a8029740-81ec-492e-bb55-c0348a4fc30f.lovable.app-1776621267996.png" onerror="this.remove()"><span class="c"><b>Super Cam</b><span class="mono">Retro platforming</span></span></a>
+    <a class="g g2" href="https://cam-invaders.lovable.app/" target="_blank" rel="noopener"><img loading="lazy" alt="Cam Invaders" src="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/af421267-22de-41d9-b4fc-477992083bed/id-preview-a830082c--9c75c7a9-33da-42ad-b922-38c1e33f5bc7.lovable.app-1776625076652.png" onerror="this.remove()"><span class="c"><b>Cam Invaders</b><span class="mono">Pilot the ship. Blast the swarm.</span></span></a>
+    <a class="g g3" href="https://deepseaduel.life/" target="_blank" rel="noopener"><img loading="lazy" alt="Deep Sea Duel" src="https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777277641735-Deep_Sea_Duel_cover_art.webp" onerror="this.remove()"><span class="c"><b>Deep Sea Duel</b><span class="mono">Two-player underwater brawl</span></span></a>
+    <a class="g g4" href="https://totallynormalvalley.lovable.app/" target="_blank" rel="noopener"><img loading="lazy" alt="Totally Normal Valley" src="https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777030905536-cover_image.webp" onerror="this.remove()"><span class="c"><b>Totally Normal Valley</b><span class="mono">Nothing scary happens here</span></span></a>
+  </div>
+</section>
 </main>
-<footer><div class="wrap">Concept by Husnain Babar &mdash; a quick direction, not final.</div></footer>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video player"><button class="x" id="lbx" aria-label="Close">&times;</button><div class="box" id="lbbox"></div></div>
+<section class="ct" id="contact">
+  <div class="mono" style="color:var(--mute)">Contact</div>
+  <a class="mail" href="mailto:camryn.alvares@gmail.com?subject=Project%20enquiry">Got a project? Write to me</a>
+  <div class="links mono"><a href="mailto:camryn.alvares@gmail.com">camryn.alvares@gmail.com</a><a href="https://www.linkedin.com/in/camryn-alvares-533911215/" target="_blank" rel="noopener">LinkedIn</a><a href="https://camrynalvares.com" target="_blank" rel="noopener">camrynalvares.com</a></div>
+  <div class="foot mono"><span>&copy; Camryn Alvares</span><span>Concept by Husnain Babar &mdash; a quick direction, not final.</span></div>
+</section>
+
+<div class="pv" id="pv"><img alt="" src=""></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video player"><button class="x mono" id="lbx">Close &times;</button><div class="box" id="box"></div></div>
 
 <script>
 const W=[
-{t:"Last Orders &middot; An AI short film",c:"Short film",f:"film",id:"Un3EGxl6M-M"},
-{t:"Data Centers That House the Digital World",c:"Spec ad",f:"ads",id:"uLPsNO7Tghs"},
-{t:"The Secret Friend",c:"Spec ad",f:"ads",id:"xM60g1Ua5ss"},
-{t:"Burn the Backroads",c:"Music video",f:"music",id:"LvZNVB7ZzBQ"},
-{t:"Meet Lamira!",c:"Mascot",f:"anim",id:"YiBN4CVkfss",v:1},
-{t:"Lamira's Chinese New Year Wish",c:"Mascot",f:"anim",id:"WEw8of_Tuvk",v:1},
-{t:"Lamira's Christmas Wish",c:"Mascot",f:"anim",id:"XCFGM3P4pwk",v:1},
-{t:"The Clever Lamb",c:"Animated story",f:"anim",id:"FvDWSeghSlw"},
-{t:"David and Goliath",c:"Animated story",f:"anim",id:"iWm90naaWQE"},
-{t:"The Good Samaritan",c:"Animated story",f:"anim",id:"Qj4N6_uGj50"},
-{t:"Nua UGC ad",c:"UGC ad",f:"ads",id:"M4IhhrMhBt8",v:1},
-{t:"Nua UGC ad, take two",c:"UGC ad",f:"ads",id:"XFA44c4pAwg",v:1}
-];
-const G=[["Cam Invaders","Pilot the ship. Blast the swarm.","https://cam-invaders.lovable.app/","https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/af421267-22de-41d9-b4fc-477992083bed/id-preview-a830082c--9c75c7a9-33da-42ad-b922-38c1e33f5bc7.lovable.app-1776625076652.png","g1"],["Super Cam","Retro platforming, max chaos.","https://super-cam.lovable.app/","https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c07eeca8-8031-4b47-8f34-5bc45f2f5d8b/id-preview-af8c5186--a8029740-81ec-492e-bb55-c0348a4fc30f.lovable.app-1776621267996.png","g2"],["Deep Sea Duel","Ride the shrimp. Battle the deep.","https://deepseaduel.life/","https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777277641735-Deep_Sea_Duel_cover_art.webp","g3"],["Totally Normal Valley","Where nothing scary ever happens.","https://totallynormalvalley.lovable.app/","https://storage.googleapis.com/gpt-engineer-file-uploads/1NISL0Q7AWdaFWXuqiKsVmrzG6b2/social-images/social-1777030905536-cover_image.webp","g4"]];
-const grid=document.getElementById('grid');
-const PL='<svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg>';
-W.forEach(w=>{const b=document.createElement('button');b.className='tile';b.dataset.f=w.f;b.dataset.id=w.id;if(w.v)b.dataset.v=1;
-b.innerHTML=`<div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${w.id}/hqdefault.jpg" alt=""><span class="pl">${PL}</span></div><div class="meta"><div class="cat">${w.c}</div><h3>${w.t}</h3></div>`;grid.appendChild(b)});
-G.forEach(g=>{const a=document.createElement('a');a.className='tile game';a.dataset.f='game';a.href=g[2];a.target='_blank';a.rel='noopener';
-a.innerHTML=`<div class="th ${g[4]}"><img loading="lazy" src="${g[3]}" alt="${g[0]} cover" onerror="this.remove()"><span class="gn">${g[0]}</span></div><div class="meta"><div class="cat">Playable game</div><h3>${g[1]}</h3></div>`;grid.appendChild(a)});
-/* filter */
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
-document.querySelectorAll('.tile').forEach(t=>t.classList.toggle('hide',c.dataset.f!=='all'&&t.dataset.f!==c.dataset.f))});
-/* lightbox */
-const lb=document.getElementById('lb'),box=document.getElementById('lbbox');
-function open(id,v){lb.classList.toggle('vert',!!v);box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe><div class="fallback">Trouble playing? <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open on YouTube</a></div>`;lb.classList.add('on')}
+["Last Orders","AI short film","Un3EGxl6M-M"],
+["Data Centers That House the Digital World","Spec ad, 2026","uLPsNO7Tghs"],
+["The Secret Friend","Spec ad, 2025","xM60g1Ua5ss"],
+["Burn the Backroads Down","Music video","LvZNVB7ZzBQ"],
+["Meet Lamira!","Character, vertical","YiBN4CVkfss",1],
+["Lamira's Chinese New Year Wish","Character, vertical","WEw8of_Tuvk",1],
+["Lamira's Christmas Wish","Character, vertical","XCFGM3P4pwk",1],
+["The Clever Lamb","Animated story","FvDWSeghSlw"],
+["David and Goliath","Animated story","iWm90naaWQE"],
+["The Good Samaritan","Animated story","Qj4N6_uGj50"],
+["Nua UGC ad, one","UGC ad, vertical","M4IhhrMhBt8",1],
+["Nua UGC ad, two","UGC ad, vertical","XFA44c4pAwg",1]];
+const idx=document.getElementById('idx');
+W.forEach((w,i)=>{const b=document.createElement('button');b.className='rowi rv';b.dataset.id=w[2];if(w[3])b.dataset.v=1;
+b.innerHTML=`<span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${w[0]}</span><span class="k">${w[1]}</span><img class="th" loading="lazy" alt="" src="https://i.ytimg.com/vi/${w[2]}/hqdefault.jpg">`;idx.appendChild(b)});
+const lb=document.getElementById('lb'),box=document.getElementById('box'),pv=document.getElementById('pv'),pi=pv.querySelector('img');
+function open(id,v){lb.classList.toggle('vert',!!v);box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Video"></iframe><div class="fb mono">Not playing? <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open on YouTube</a></div>`;lb.classList.add('on');pv.classList.remove('on')}
 function close(){lb.classList.remove('on');box.innerHTML=''}
-document.addEventListener('click',e=>{const t=e.target.closest('.tile[data-id],#reel');if(t&&!t.classList.contains('game')){open(t.dataset.id,t.dataset.v)}if(e.target===lb||e.target.id==='lbx')close()});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)open(t.dataset.id,t.dataset.v);if(e.target===lb||e.target.id==='lbx')close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
-/* reel crossfade */
-const R=document.getElementById('reel');const sl=[...document.querySelectorAll('#reel .slide')];let i=0;
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{sl[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');R.dataset.id=sl[i].dataset.id;document.getElementById('rcap').innerHTML=sl[i].dataset.t},5200)}
+/* hover preview */
+if(matchMedia('(hover:hover)').matches){
+idx.addEventListener('mouseover',e=>{const r=e.target.closest('.rowi');if(r){pi.src=`https://i.ytimg.com/vi/${r.dataset.id}/hqdefault.jpg`;pv.classList.add('on')}});
+idx.addEventListener('mouseleave',()=>pv.classList.remove('on'));
+document.addEventListener('mousemove',e=>{const w=pv.offsetWidth,h=pv.offsetHeight;let x=e.clientX+24,y=e.clientY-h/2;if(x+w>innerWidth-10)x=e.clientX-w-24;pv.style.transform=`translate(${x}px,${y}px)`})}
 /* reveal */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
 </body>
